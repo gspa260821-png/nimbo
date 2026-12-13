@@ -7,7 +7,7 @@ datos de Open-Meteo. Permite guardar ciudades favoritas y elegir las unidades de
 
 | Campo | Dato |
 |---|---|
-| Nombre | [COMPLETAR] |
+| Nombre | Jorge Salazar |
 | Usuario de GitHub | gspa260821-png |
 | Asignatura | Programación para Dispositivos Móviles (Programación IV) |
 | Docente | Gregorio Cruz |
